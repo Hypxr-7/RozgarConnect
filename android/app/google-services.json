@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982506169952",
+    "project_id": "rozgarconnect-5ac6a",
+    "storage_bucket": "rozgarconnect-5ac6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982506169952:android:845066b54c341ef990c505",
+        "android_client_info": {
+          "package_name": "com.rozgarconnect.rozgar_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVbkL7q2spjZXUpfSVW_GNgU8FzZB9xcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
